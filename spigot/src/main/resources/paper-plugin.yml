@@ -1,0 +1,27 @@
+name: packetevents
+version: ${version}
+api-version: '1.21.8'
+main: io.github.retrooper.packetevents.PacketEventsPlugin
+authors:
+  - retrooper
+folia-supported: true
+dependencies:
+  server:
+    ProtocolLib:
+      required: false
+      load: BEFORE
+    ProtocolSupport:
+      required: false
+      load: BEFORE
+    ViaVersion:
+      required: false
+      load: BEFORE
+    ViaBackwards:
+      required: false
+      load: BEFORE
+    ViaRewind:
+      required: false
+      load: BEFORE
+    Geyser-Spigot:
+      required: false
+      load: BEFORE
